@@ -2,7 +2,7 @@
 name = "maki-btc"
 version = "0.1.0"
 edition = "2021"
-license = "MIT"
+license = "BSD-3-Clause"
 description = "maki's Bitcoin wallet: accounts from maki's keys, addresses, and PSBTs reviewed before they're signed"
 
 [dependencies]

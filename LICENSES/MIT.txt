@@ -1,6 +1,7 @@
 MIT License
 
-Copyright (c) 2026 .kara
+(For the code of others that NOTICE.md names: the copyright holders are named there and in the files.
+maki's own code was under this license until 24 December 2026.)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

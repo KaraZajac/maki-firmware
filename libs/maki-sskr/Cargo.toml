@@ -2,7 +2,7 @@
 name = "maki-sskr"
 version = "0.1.0"
 edition = "2021"
-license = "MIT"
+license = "BSD-3-Clause"
 description = "maki's Shamir backup: a recovery phrase's entropy split into SSKR shares (Blockchain Commons' Sharded Secret Key Reconstruction), written as ByteWords, and put back together"
 
 [dependencies]

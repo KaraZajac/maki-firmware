@@ -21,10 +21,12 @@ changed files can't carry the note: `Cargo.lock`, which cargo writes, and
 `apps-baosec/vault2/locales/i18n.json`, whose format has no comments. Files maki added to one
 of Xous's crates say "Added for maki" at their top, and are under that crate's license.
 
-## maki: MIT License
+## maki: BSD 3-Clause License
 
-maki's own code is licensed under the MIT License: `LICENSES/MIT.txt`, Copyright (c) 2026
-.kara. It's everything maki added, each crate's `Cargo.toml` saying `license = "MIT"`:
+maki's own code is licensed under the BSD 3-Clause License: `LICENSES/BSD-3-Clause.txt`,
+Copyright (c) 2026, .kara. (It was under the MIT License until 24 December 2026, and what was
+published until then keeps it.) It's everything maki added, each crate's `Cargo.toml` saying
+`license = "BSD-3-Clause"`:
 
 - `apps-baosec/maki-launcher`, `maki-app-host`, `maki-apps` and `maki-spawn`
 - `services/maki-keys` and `services/maki-link`
@@ -32,7 +34,7 @@ maki's own code is licensed under the MIT License: `LICENSES/MIT.txt`, Copyright
 - `sdk/`: the `maki-app` crate, the `maki` tool and the example apps (`sdk/LICENSE`)
 
 Apps written with the SDK are their authors', under whatever license they choose; an app built
-with it contains `maki-app`, whose MIT notice goes with it.
+with it contains `maki-app`, whose notice (`sdk/LICENSE`) goes with it.
 
 ## Parts of maki's code that came from elsewhere
 

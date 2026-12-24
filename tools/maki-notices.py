@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: BSD-3-Clause
 # Part of maki (see NOTICE.md): Copyright (c) 2026 .kara
 """Third-party notices for what maki ships: the badge image, and the maki store's apps.
 
@@ -341,8 +341,8 @@ def main():
             'every service)' if mode == 'image' else "the maki store's apps, built from `sdk/`")
     print(f"# Third-party notices\n")
     print(f"For {what}, from maki-firmware at `{commit}`. Made by `tools/maki-notices.py {mode}`.\n")
-    print("Xous is licensed under the Apache License 2.0 (`LICENSE`), maki's own code under the MIT "
-          "License (`LICENSES/MIT.txt`): see `NOTICE.md`. What follows is everything else compiled in, "
+    print("Xous is licensed under the Apache License 2.0 (`LICENSE`), maki's own code under the BSD "
+          "3-Clause License (`LICENSES/BSD-3-Clause.txt`): see `NOTICE.md`. What follows is everything else compiled in, "
           "with its license and its authors' notices. Where a crate offers a choice of licenses, the "
           "notice is for the one taken here (MIT, where offered). None is under a copyleft license.\n")
     if mode == 'image':

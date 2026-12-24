@@ -2,7 +2,7 @@
 name = "maki-trx"
 version = "0.1.0"
 edition = "2021"
-license = "MIT"
+license = "BSD-3-Clause"
 description = "maki's Tron account: its addresses, and what it signs, read strictly and shown first"
 
 [dependencies]
